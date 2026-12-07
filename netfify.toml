@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://ahchdzc.ccwu.cc"
+  status = 200
+  force = true
